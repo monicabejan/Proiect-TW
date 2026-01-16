@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Categorie</title>
+    <link rel="stylesheet" href="smain.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="main.html"><h1 class="brand">SITE JOCURI</h1></a>
+        <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+      </div>
+      <div class="search-container">
+        <input type="text" id="game-search" placeholder="Caută jocuri..." />
+        <div id="search-suggestions" class="suggestions-box"></div>
+      </div>
+    </header>
+    <nav>
+      <div class="dropdown">
+        <div class="menu">Menu</div>
+        <div class="dropdown-content">
+          <a href="category.html?type=fashion">Fashion</a>
+          <a href="category.html?type=puzzle">Puzzle</a>
+          <a href="category.html?type=driving">Driving</a>
+          <a href="category.html?type=action">Action</a>
+          <a href="category.html?type=animals">Animals</a>
+          <a href="category.html?type=2players">2 Players</a>
+        </div>
+      </div>
+    </nav>
+    <main class="container">
+      <h1
+        id="category-title"
+        style="margin: 20px 0; text-transform: uppercase"
+      ></h1>
+      <div class="grid" id="category-grid"></div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

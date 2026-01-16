@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jocuri Online</title>
+    <link rel="stylesheet" href="smain.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="main.html"><h1 class="brand">SITE JOCURI</h1></a>
+        <div class="search-container">
+          <input type="text" id="game-search" placeholder="Caută..." />
+          <div id="search-suggestions" class="suggestions-box"></div>
+        </div>
+        <button id="dark-mode-toggle" class="theme-toggle">🌙</button>
+      </div>
+    </header>
+
+    <nav>
+      <div class="dropdown">
+        <div class="menu">Menu</div>
+        <div class="dropdown-content">
+          <a href="category.html?type=fashion">Fashion</a>
+          <a href="category.html?type=puzzle">Puzzle</a>
+          <a href="category.html?type=driving">Driving</a>
+          <a href="category.html?type=action">Action</a>
+          <a href="category.html?type=animals">Animals</a>
+          <a href="category.html?type=2players">2 Players</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container" id="main-content"></main>
+
+    <section class="container comments-section">
+      <h2>Recenzii</h2>
+      <div class="comment-form">
+        <input type="text" id="comment-username" placeholder="Nume" />
+        <div class="rating-container">
+          <canvas
+            id="star-canvas"
+            width="200"
+            height="40"
+            style="cursor: pointer"
+          ></canvas>
+        </div>
+        <textarea id="comment-text" placeholder="Comentariu"></textarea>
+        <button id="submit-comment">Trimite</button>
+      </div>
+      <div id="comments-display"></div>
+    </section>
+
+    <footer class="container newsletter-footer">
+      <h3>Abonează-te</h3>
+      <form id="newsletter-form">
+        <input type="text" id="email-input" placeholder="Email" />
+        <button type="submit">OK</button>
+        <p id="form-message"></p>
+      </form>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
