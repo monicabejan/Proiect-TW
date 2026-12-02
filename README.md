@@ -26,7 +26,10 @@ Deoarece aplicația folosește cereri asincrone (`fetch`) pentru a încărca fi�
    git clone https://github.com/monicabejan/Proiect-TW.git
 
 2.  Deschide folderul proiectului în Visual Studio Code.
-3.  Pornește aplicația folosind extensia Live Server (click dreapta pe index.html -> Open with Live Server) sau prin Python:
-      ```bash
-      python -m http.server 8000
-4. Accesează `http://localhost:8000` în browser.
+3.  Pornește aplicația folosind extensia Live Server (click dreapta pe main.html -> Open with Live Server). Aplicația se va deschide automat în browser.
+
+## Capturi de ecran
+
+<img width="1820" height="1080" alt="image" src="https://github.com/user-attachments/assets/4ae812b0-8e1c-4788-9eaa-7ff72284ca53" />
+<img width="1820" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9996156-0a2f-4da4-a058-be1d5477f08b" />
+
